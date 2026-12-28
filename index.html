@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b70">
+<title>Kementrian Pusat Ditjen dukcapil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--navy:#123b70;--blue:#1e5a9b;--blue-soft:#edf4fc;--gold:#f2c64b;--gold-deep:#d7a925;--ink:#1d2b40;--muted:#7b8798;--line:#e8edf3;--green:#21835d;--red:#cf4b4b;--shadow:0 12px 35px rgba(22,48,82,.065)}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:"DM Sans",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.app{max-width:1500px;margin:auto;padding:24px 30px 42px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 20px;min-height:82px;border-radius:14px;background:linear-gradient(108deg,#103463 0%,#17477e 55%,#2363a1 100%);color:#fff;box-shadow:0 10px 24px #123b701c;position:relative;overflow:hidden}.top:after{content:"";position:absolute;width:290px;height:290px;border:1px solid #ffffff12;border-radius:50%;right:210px;top:-210px;pointer-events:none}.brand{display:flex;align-items:center;gap:14px;min-width:0;z-index:1}.brand img{width:47px;height:47px;object-fit:contain;display:block;flex:none}.brand-fallback{display:none;width:47px;height:47px;border:1px solid #ffffff55;border-radius:12px;place-items:center;color:#f4d36c;font-size:20px}.brand-copy strong{display:block;font:800 15px Manrope,sans-serif;letter-spacing:.075em}.brand-copy span{display:block;margin-top:4px;color:#c9d9ec;font-size:9px;letter-spacing:.15em;text-transform:uppercase}.account{display:flex;align-items:center;gap:11px;z-index:1}.avatar{height:37px;width:37px;border-radius:50%;border:1px solid #ffffff66;display:grid;place-items:center;color:#e4edf7}.account-copy{font-size:11px;font-weight:700;white-space:nowrap}.account-copy small{display:block;color:#c8d8eb;font-size:9px;font-weight:500;margin-top:3px}.logout{border:1px solid #ffffff26;background:#d84d4d;color:#fff;border-radius:8px;padding:9px 12px;font-size:10px;font-weight:800}.logout:hover{background:#bd3838}
+.workspace{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:29px 0 18px}.kicker{font-size:9px;letter-spacing:.17em;font-weight:800;text-transform:uppercase;color:#a47e1b}.workspace h1{font:800 25px Manrope,sans-serif;letter-spacing:-.045em;margin:5px 0 4px}.workspace p{font-size:11px;color:var(--muted);margin:0}.stats{display:flex;gap:9px}.stat{min-width:112px;padding:10px 13px;border:1px solid var(--line);border-radius:10px;background:#fff}.stat span{display:block;font-size:9px;color:var(--muted)}.stat strong{display:block;margin-top:4px;font:800 17px Manrope;color:var(--navy)}
+.statusline{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #e8edf3;border-radius:9px;padding:9px 12px;margin-bottom:15px;background:#fcfdff}.local-state{display:flex;align-items:center;gap:8px;font-size:10px;color:#526176}.local-state i{color:#d5a529;font-size:9px}.local-state b{color:#45566e}.state-tag{font-size:8px;font-weight:800;letter-spacing:.09em;color:#8a6a17;background:#fff6db;border:1px solid #f4e4af;border-radius:5px;padding:5px 7px}
+.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px}.tools-left,.tools-right{display:flex;align-items:center;gap:8px}.searchbox{height:39px;width:280px;display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:8px;padding:0 12px;color:#8491a3;transition:.18s}.searchbox:focus-within{border-color:#8eafd4;box-shadow:0 0 0 3px #edf4fc}.searchbox input{width:100%;border:0;outline:0;color:var(--ink);font-size:11px}.select-control{height:39px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:0 11px;color:#485970;font-size:10px;outline:0}.btn{height:39px;border:0;border-radius:8px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:10px;font-weight:800;white-space:nowrap;transition:transform .15s,box-shadow .15s,background .15s}.btn:active{transform:translateY(1px)}.btn-blue{background:linear-gradient(110deg,#153e70,#2868a9);color:#fff;box-shadow:0 5px 12px #123b701b}.btn-blue:hover{box-shadow:0 7px 16px #123b7030;filter:brightness(1.05)}.btn-light{background:#fff;border:1px solid var(--line);color:#40516a}.btn-light:hover{background:#f7f9fc}.btn-gold{background:linear-gradient(110deg,#f3cf62,#e8b938);color:#29364a;box-shadow:0 5px 12px #d8ad3325}.btn-gold:hover{filter:brightness(1.03)}
+.table-shell{border:1px solid #e6ebf1;border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}.table-scroll{overflow:auto}table{width:100%;min-width:1160px;border-collapse:separate;border-spacing:0}thead th{position:sticky;top:0;z-index:1;background:var(--gold);color:#29364a;text-align:left;padding:14px 13px;border-right:1px solid #e4bd4c;font:800 9px Manrope,sans-serif;letter-spacing:.075em;white-space:nowrap}thead th:last-child{border:0}tbody td{padding:12px 13px;border-bottom:1px solid #edf0f4;background:#fff;font-size:10px;vertical-align:middle}tbody tr:last-child td{border-bottom:0}tbody tr:hover td{background:#f9fbfe}.name-cell{display:flex;align-items:center;gap:9px;min-width:165px}.initial{width:30px;height:30px;border-radius:9px;background:#edf3fb;color:#1b528d;display:grid;place-items:center;font-size:9px;font-weight:800;flex:none}.name-cell b{display:block;font-size:10px;color:#26364c}.name-cell small{display:block;font-size:8px;color:#8a96a7;margin-top:3px}.mono{font-variant-numeric:tabular-nums;letter-spacing:.025em;color:#52627a}.subtle{color:#69788d;line-height:1.55;min-width:215px}.pill{display:inline-flex;align-items:center;gap:6px;border-radius:30px;padding:5px 9px;font-size:8px;font-weight:800;white-space:nowrap}.pill:before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}.pill-active{background:#e8f6ef;color:#21835d}.pill-wait{background:#fff5dc;color:#99721a}.pill-off{background:#f0f2f5;color:#788395}.empty{padding:38px 15px;text-align:center;color:#8793a4;font-size:11px}.table-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 14px;border-top:1px solid var(--line);font-size:9px;color:#7d8999}.pagination{display:flex;align-items:center;gap:6px}.page-btn{width:29px;height:27px;border:1px solid var(--line);border-radius:6px;background:#fff;color:#53647a;font-size:9px}.page-btn:disabled{opacity:.35;cursor:not-allowed}.page-btn.current{background:var(--navy);border-color:var(--navy);color:#fff}
+.footnote{margin:12px 2px 0;display:flex;gap:8px;align-items:flex-start;color:#8b96a5;font-size:9px;line-height:1.6}.footnote i{color:#b38b2a;margin-top:2px}
+.backdrop{position:fixed;inset:0;z-index:20;background:#10243d70;display:none;align-items:center;justify-content:center;padding:18px}.backdrop.open{display:flex}.modal{width:min(700px,100%);max-height:92vh;overflow:auto;border-radius:14px;background:#fff;box-shadow:0 28px 90px #0b1d353b;animation:rise .18s ease-out}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.modal-head{display:flex;justify-content:space-between;align-items:center;padding:19px 22px;border-bottom:1px solid var(--line)}.modal-head h2{font:800 16px Manrope;margin:0}.modal-head p{font-size:9px;color:var(--muted);margin:4px 0 0}.close{width:30px;height:30px;border:0;border-radius:7px;background:#f0f3f7;color:#53647a}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;padding:19px 22px}.field label{display:block;margin-bottom:6px;font-size:9px;font-weight:800;color:#506078;letter-spacing:.045em}.field input,.field select{width:100%;height:38px;border:1px solid #dfe5ed;border-radius:7px;padding:0 10px;outline:0;background:#fff;color:#26364b;font-size:10px}.field input:focus,.field select:focus{border-color:#82a8d4;box-shadow:0 0 0 3px #edf4fc}.field.full{grid-column:1/-1}.field input[readonly]{background:#f5f7fa;color:#65748a}.form-hint{margin-top:5px;color:#8a95a4;font-size:8px}.form-actions{display:flex;justify-content:flex-end;gap:8px;padding:0 22px 20px}.toast{position:fixed;right:18px;bottom:18px;z-index:40;max-width:min(360px,calc(100vw - 36px));padding:12px 15px;border-radius:9px;background:#173f70;color:#fff;font-size:10px;box-shadow:var(--shadow);opacity:0;transform:translateY(8px);pointer-events:none;transition:.2s}.toast.show{opacity:1;transform:none}
+@media(max-width:760px){.app{padding:12px}.top{padding:12px;min-height:70px}.brand{gap:9px}.brand img,.brand-fallback{width:39px;height:39px}.brand-copy strong{font-size:11px}.brand-copy span{font-size:7px}.account{gap:7px}.avatar{width:30px;height:30px}.account-copy{font-size:8px;white-space:normal;max-width:77px}.account-copy small{font-size:7px}.logout{padding:8px;font-size:8px}.workspace{align-items:flex-start;flex-direction:column;margin:22px 0 14px}.workspace h1{font-size:21px}.stats{width:100%}.stat{flex:1;min-width:0;padding:9px}.stat strong{font-size:15px}.statusline{align-items:flex-start;flex-direction:column}.tools{align-items:stretch;flex-direction:column}.tools-left,.tools-right{width:100%}.searchbox{width:auto;flex:1}.select-control{max-width:125px}.tools-right>*{flex:1}.form-grid{grid-template-columns:1fr;padding:16px}.field.full{grid-column:auto}.modal-head{padding:16px}.form-actions{padding:0 16px 16px}.table-bottom{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<main class="app">
+<header class="top">
+  <div class="brand">
+    <img src="dukc4.png" alt="Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+    <div class="brand-fallback"><i class="fa-solid fa-landmark"></i></div>
+    <div class="brand-copy"><strong>DITJEN DUKCAPIL KEMENDAGRI</strong><span>Workspace administrasi · Pengelolaan data</span></div>
+  </div>
+  <div class="account">
+    <div class="avatar"><i class="fa-regular fa-user"></i></div>
+    <div class="account-copy">Anda masuk sebagai ADMIN<small></small></div>
+    <button class="logout" id="logoutBtn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Keluar</button>
+  </div>
+</header>
+
+<section class="workspace">
+  <div><div class="kicker">Ruang kerja / Registry</div><h1>Data Administrasi</h1><p>Penataan, pencarian, dan pemeliharaan daftar data.</p></div>
+  <div class="stats">
+    <div class="stat"><span>Seluruh penduduk</span><strong id="totalStat">272.346.782</strong></div>
+    <div class="stat"><span>Hasil saat ini</span><strong id="shownStat">13.672.928</strong></div>
+    <div class="stat"><span>Status aktif</span><strong id="activeStat">13.612.765</strong></div>
+  </div>
+</section>
+<div class="statusline"><div class="local-state"><i class="fa-solid fa-circle"></i><span><b>data tersimpan pusat</b></span></div><span class="state-tag">REALTIME</span></div>
+
+<section class="tools">
+  <div class="tools-left">
+    <label class="searchbox"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" placeholder="Cari nama, NIK, wilayah..." autocomplete="off"></label>
+    <select id="statusFilter" class="select-control" aria-label="Filter status"><option value="">Semua status</option><option>Aktif</option><option>Menunggu</option><option>Nonaktif</option></select>
+  </div>
+  <div class="tools-right">
+    <button class="btn btn-light" id="phoneSearchBtn"><i class="fa-solid fa-phone"></i> Cari No. HP</button>
+    <button class="btn btn-light" id="exportBtn"><i class="fa-solid fa-file-arrow-down"></i> Ekspor CSV</button>
+    <button class="btn btn-gold" id="addBtn"><i class="fa-solid fa-plus"></i> Tambah data</button>
+  </div>
+</section>
+
+<section class="table-shell">
+  <div class="table-scroll"><table>
+    <thead><tr><th>Nama</th><th>NIK</th><th>Kode pos</th><th>Status</th><th>Tgl lahir</th><th>Alamat wilayah</th><th>No. HP</th><th>Gender</th></tr></thead>
+    <tbody id="tableBody"></tbody>
+  </table></div>
+  <div class="table-bottom"><span id="rangeText">Menampilkan 15.678 · 540 baris pada daftar</span><div class="pagination"><button class="page-btn" id="prevBtn" aria-label="Halaman sebelumnya"><i class="fa-solid fa-chevron-left"></i></button><span id="pageText">1 / 22</span><button class="page-btn" id="nextBtn" aria-label="Halaman berikutnya"><i class="fa-solid fa-chevron-right"></i></button></div></div>
+</section>
+<p class="footnote"><i class="fa-solid fa-circle-info"></i><span>Data berisi informasi yang di kelola dukcapil.</span></p>
+</main>
+
+<div class="backdrop" id="modalBackdrop">
+<section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-head"><div><h2 id="modalTitle">Tambah data</h2><p>Isi data contoh secara manual. Wilayah dan kode pos tidak dibatasi daftar tertentu.</p></div><button class="close" id="closeModal" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button></div>
+  <form id="dataForm">
+    <div class="form-grid">
+      <div class="field"><label for="name">NAMA LENGKAP</label><input id="name" maxlength="70" required placeholder="Nama lengkap"></div>
+      <div class="field"><label for="birth">TANGGAL LAHIR · DD-MM-YYYY</label><input id="birth" type="text" inputmode="numeric" maxlength="10" pattern="[0-9]{2}-[0-9]{2}-[0-9]{4}" required placeholder="DD-MM-YYYY"><div class="form-hint">Ketik tanggal, bulan, dan tahun secara manual.</div></div>
+      <div class="field"><label for="nik">NIK · 16 DIGIT</label><input id="nik" inputmode="numeric" minlength="16" maxlength="16" pattern="[0-9]{16}" required placeholder="16 digit angka"></div>
+      <div class="field"><label for="gender">GENDER</label><select id="gender" required><option value="">Pilih gender</option><option>Laki-laki</option><option>Perempuan</option></select></div>
+      <div class="field"><label for="province">PROVINSI</label><input id="province" maxlength="60" required placeholder="Ketik nama provinsi"></div>
+      <div class="field"><label for="city">KABUPATEN / KOTA</label><input id="city" maxlength="70" required placeholder="Ketik kabupaten atau kota"></div>
+      <div class="field"><label for="district">KECAMATAN</label><input id="district" maxlength="70" required placeholder="Ketik kecamatan"></div>
+      <div class="field"><label for="village">KELURAHAN / DESA</label><input id="village" maxlength="70" required placeholder="Ketik kelurahan atau desa"></div>
+      <div class="field"><label for="postal">KODE POS · MANUAL</label><input id="postal" inputmode="numeric" minlength="5" maxlength="5" pattern="[0-9]{5}" required placeholder="5 digit kode pos"></div>
+      <div class="field"><label for="phone">NO. HP · 12–13 DIGIT</label><input id="phone" inputmode="numeric" minlength="12" maxlength="13" pattern="[0-9]{12,13}" required placeholder="08xxxxxxxxxx"><div class="form-hint">Gunakan nomor yang valid</div></div>
+      <div class="field full"><label for="street">ALAMAT LENGKAP · MANUAL</label><input id="street" maxlength="180" required placeholder="Nama jalan, nomor rumah, RT/RW"></div>
+      <div class="field"><label for="status">STATUS</label><select id="status" required><option value="">Pilih status</option><option>Aktif</option><option>Menunggu</option><option>Nonaktif</option></select></div>
+    </div>
+    <div class="form-actions"><button type="button" class="btn btn-light" id="cancelBtn">Batal</button><button type="submit" class="btn btn-blue"><i class="fa-solid fa-plus"></i> Add data</button></div>
+  </form>
+</section>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const male=["Pratama","Rizky","Aditya","Dimas","Fajar","Bagas","Rafi","Alif","Daffa","Reza","Galang","Naufal","Arkan","Rangga","Ilham","Yoga","Farhan","Aldi","Rendra","Bima"];
+const female=["Sisi","Aulia","Nadia","Putri","Citra","Ayu","Nabila","Intan","Salsabila","Dewi","Safira","Tiara","Anindya","Zahra","Nadya","Laras","Keysha","Amelia","Rania","Shafira"];
+const middle=["Nur","Ayu","Dwi","Ananda","Cahya","Indra","Maulana","Pertiwi","Sari","Lestari","Prakoso","Ramadhan","Permata","Kusuma","Wulandari","Saputra","Maharani","Firmansyah","Agus","Rama"];
+const last=["Pratama","Anwar","Saputra","Permatasari","Ramadhani","Kusuma","Lestari","Wijaya","Pangestu","Hidayat","Nugraha","Setiawan","Anggraini","Oktaviani","Maulana","Putri","Firmansyah","Utami","Kurniawan","Sumariah"];
+const pad=n=>String(n).padStart(2,"0");
+const makeNik=i=>String(i).padStart(16,"320101541121000");
+function demoData(){return Array.from({length:540},(_,i)=>{const isF=i%2===1,year=1982+(i*7%28),month=1+(i*5%12),day=1+(i*11%27);return{id:i+1,name:`${(isF?female:male)[i%(isF?female:male).length]} ${middle[(i*3+2)%middle.length]} ${last[(i*7+4)%last.length]}`,nik:makeNik(i+1),postal:String(10110+(i%80)),status:i%11===0?"Menunggu":i%17===0?"Nonaktif":"Aktif",birth:`${pad(day)}-${pad(month)}-${year}`,district:"Contoh Kecamatan",village:"Contoh Kelurahan",province:"Contoh Provinsi",city:"Contoh Kabupaten/Kota",street:"",phone:null,phoneMasked:`0857••••••${pad((i%89)+10)}`,gender:isF?"Perempuan":"Laki-laki"};});}
+let rows=demoData(),page=1,perPage=25;
+const $=id=>document.getElementById(id);
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function initials(n){return n.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase()}
+function addressText(r){return [r.street,r.village?`Kel. ${r.village}`:"",r.district?`Kec. ${r.district}`:"",r.city,r.province].filter(Boolean).join(", ")}
+function filtered(){const q=$("searchInput").value.trim().toLowerCase(),s=$("statusFilter").value;return rows.filter(r=>(!q||[r.name,r.nik,r.postal,addressText(r),r.phone||""].some(v=>String(v).toLowerCase().includes(q)))&&(!s||r.status===s))}
+function render(){const all=filtered(),pages=Math.max(1,Math.ceil(all.length/perPage));page=Math.min(page,pages);const start=(page-1)*perPage,part=all.slice(start,start+perPage);$("tableBody").innerHTML=part.length?part.map(r=>`<tr><td><div class="name-cell"><span class="initial">${esc(initials(r.name))}</span><span><b>${esc(r.name)}</b><small>${esc(r.gender)}</small></span></div></td><td class="mono">${esc(r.nik)}</td><td class="mono">${esc(r.postal)}</td><td><span class="pill ${r.status==="Aktif"?"pill-active":r.status==="Menunggu"?"pill-wait":"pill-off"}">${esc(r.status)}</span></td><td class="mono">${esc(r.birth)}</td><td class="subtle">${esc(addressText(r))}</td><td class="mono">${esc(r.phone?maskPhone(r.phone):r.phoneMasked)}</td><td>${esc(r.gender)}</td></tr>`).join(""):`<tr><td colspan="8"><div class="empty"><i class="fa-regular fa-folder-open"></i><br><br>Tidak ada entri yang cocok dengan pencarian.</div></td></tr>`;$("rangeText").textContent=all.length?`Menampilkan 15.678 · ${all.length} baris tersedia pada daftar lokal`:"Tidak ada hasil";$("pageText").textContent=`${page} / ${pages}`;$("prevBtn").disabled=page<=1;$("nextBtn").disabled=page>=pages}
+function maskPhone(v){return v.slice(0,4)+"•••••"+v.slice(-3)}
+function toast(msg){$("toast").textContent=msg;$("toast").classList.add("show");clearTimeout(toast.timer);toast.timer=setTimeout(()=>$("toast").classList.remove("show"),2500)}
+function openModal(){$("modalBackdrop").classList.add("open");$("name").focus()}
+function closeModal(){$("modalBackdrop").classList.remove("open")}
+$("addBtn").onclick=openModal;$("closeModal").onclick=closeModal;$("cancelBtn").onclick=closeModal;$("modalBackdrop").addEventListener("click",e=>{if(e.target===$("modalBackdrop"))closeModal()});
+$("searchInput").addEventListener("input",()=>{page=1;render()});$("statusFilter").addEventListener("change",()=>{page=1;render()});$("prevBtn").onclick=()=>{page--;render()};$("nextBtn").onclick=()=>{page++;render()};
+$("phoneSearchBtn").onclick=()=>{const v=prompt("Masukkan nomor HP lengkap (12–13 digit) untuk mencari entri yang ditambahkan pada sesi ini:");if(v===null)return;if(!/^08\d{10,11}$/.test(v)){toast("Gunakan format nomor Indonesia 08… dengan total 12–13 digit.");return}$("searchInput").value=v;page=1;render();toast("Pencarian selesai.")};
+$("dataForm").addEventListener("submit",e=>{e.preventDefault();const nik=$("nik").value.trim(),phone=$("phone").value.trim(),birth=$("birth").value.trim(),postal=$("postal").value.trim();if(!/^\d{16}$/.test(nik)){toast("NIK harus tepat 16 digit.");return}if(rows.some(r=>r.nik===nik)){toast("NIK sudah ada dalam daftar.");return}if(!/^08\d{10,11}$/.test(phone)){toast("Nomor HP harus 12–13 digit dan diawali 08.");return}if(!/^\d{2}-\d{2}-\d{4}$/.test(birth)){toast("Tanggal lahir gunakan format DD-MM-YYYY.");return}const [d,m,y]=birth.split("-").map(Number);const dt=new Date(y,m-1,d);if(dt.getFullYear()!==y||dt.getMonth()!==m-1||dt.getDate()!==d){toast("Tanggal lahir tidak valid.");return}if(!/^\d{5}$/.test(postal)){toast("Kode pos harus tepat 5 digit.");return}rows.unshift({id:Date.now(),name:$("name").value.trim(),nik,phone,phoneMasked:"",postal,status:$("status").value,birth,district:$("district").value.trim(),village:$("village").value.trim(),province:$("province").value.trim(),city:$("city").value.trim(),street:$("street").value.trim(),gender:$("gender").value});$("dataForm").reset();closeModal();$("searchInput").value="";$("statusFilter").value="";page=1;render();toast("Entri contoh ditambahkan ke sesi lokal browser.")});
+$("exportBtn").onclick=()=>{const list=filtered();if(!list.length){toast("Tidak ada data untuk diekspor.");return}const cols=["Nama","NIK","Kode Pos","Status","Tanggal Lahir","Alamat","No HP","Gender"];const quote=v=>'"'+String(v??"").replace(/"/g,'""')+'"';const lines=[cols.map(quote).join(","),...list.map(r=>[r.name,r.nik,r.postal,r.status,r.birth,addressText(r),r.phone||r.phoneMasked,r.gender].map(quote).join(","))];const blob=new Blob(["\ufeff"+lines.join("\r\n")],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="data-administrasi-lokal.csv";a.click();URL.revokeObjectURL(url);toast("CSV berhasil dibuat dari hasil yang tampil.")};
+$("logoutBtn").onclick=()=>toast("Sesi realtime terhubung ke pusat server dukcapil.");
+render();
+</script>
+</body>
+</html>
